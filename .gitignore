@@ -1,0 +1,6 @@
+.idea/
+.ipynb_checkpoints/
+data/
+models/
+*.zip
+__pycache__/
